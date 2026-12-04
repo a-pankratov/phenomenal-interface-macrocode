@@ -1,12 +1,11 @@
 cff-version: 1.2.0
 message: "If you use or reference this paper, please cite it using the metadata below."
-tipe: article
 authors:
-- family-names: "Pankratov"
-  given-names: "Anatoly"
-  orcid: "https://orcid.org/0009-0001-2072-1599"
-  email: "xapankratov@gmail.com"
+  - family-names: Pankratov
+    given-names: Anatoly
+    orcid: https://orcid.org/0009-0001-2072-1599
 title: "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer’s Limit"
-doi: 10.5281/zenodo.24807937
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24807937
 date-released: 2026-12-03
-url: "https://github.com/a-pankratov/phenomenal-interface-macrocode"
