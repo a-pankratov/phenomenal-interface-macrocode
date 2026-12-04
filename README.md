@@ -1,5 +1,7 @@
 # The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer’s Limit
 
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.24807937)
+
 **Author:** Anatoly Pankratov (Independent Researcher, Moscow, Russia)  
 **ORCID:** [0009-0001-2072-1599](https://orcid.org)  
 **Contact:** `xapankratov@gmail.com`
@@ -16,8 +18,11 @@ This paper offers a thermodynamic and structural-realist resolution to David Cha
 
 ## Repository Contents
 
-* `phenomenal_interface_algorithmic_macrocode.tex` — Complete LaTeX source code of the manuscript.
-* `phenomenal_interface_algorithmic_macrocode.pdf` — Compiled PDF preprint.
+* `phenomenal_interface_algorithmic_macrocode.tex` — Complete LaTeX source code of the English manuscript.
+* `phenomenal_interface_algorithmic_macrocode.pdf` — Compiled PDF preprint (English).
+* `phenomenal_interface_algorithmic_macrocode_ru.tex` — Complete LaTeX source code of the Russian translation.
+* `phenomenal_interface_algorithmic_macrocode_ru.pdf` — Compiled PDF preprint (Russian).
+* `GLOSSARY.md` — Bilingual (English–Russian) ontological and mathematical glossary.
 * `CITATION.cff` — Machine-readable citation metadata.
 
 ---
@@ -26,8 +31,8 @@ This paper offers a thermodynamic and structural-realist resolution to David Cha
 
 This work is the second part of a three-part research cycle on carrier-free onto-information (OI):
 
-1. **Part I (Foundations & Physics):** Pankratov, A. (2026). *Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation* [Preprint]. Zenodo. [https://doi.org](https://doi.org)
-2. **Part II (Philosophy of Mind):** *The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer’s Limit* (This repository)
+1. **Part I (Foundations & Physics):** Pankratov, A. (2026). *Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation* [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.24793964](https://doi.org/10.5281/zenodo.24793964)
+2. **Part II (Philosophy of Mind):** *The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer’s Limit* [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.24807937](https://doi.org/10.5281/zenodo.24807937) (This repository)
 3. **Part III (Macro-Social Systems):** *In preparation*
 
 ---
@@ -41,7 +46,8 @@ If you reference this work, please use the **Cite this repository** button in th
   author       = {Pankratov, Anatoly},
   title        = {The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit},
   year         = {2026},
-  howpublished = {GitHub Preprint},
-  url          = {https://github.com}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24807937},
+  url          = {https://doi.org/10.5281/zenodo.24807937}
 }
 ```
