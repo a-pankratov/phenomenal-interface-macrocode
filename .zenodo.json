@@ -1,1 +1,31 @@
-
+{
+  "title": "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer’s Limit",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-03",
+  "creators": [
+    {
+      "name": "Pankratov, Anatoly",
+      "affiliation": "Independent Researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "description": "Thermodynamic and sheaf-theoretic resolution to the hard problem of consciousness and downward mental causation under Landauer’s limit.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ontic structural realism",
+    "carrier-free onto-information",
+    "Principle of Least Action",
+    "Synchronous Onto-Initiation",
+    "quantum indistinguishability",
+    "qualia",
+    "Landauer's principle",
+    "sheaf theory",
+    "contextuality",
+    "Kolmogorov complexity",
+    "mental causation"
+  ],
+  "language": "eng",
+  "notes": "Includes bilingual LaTeX sources and compiled PDFs (English and Russian) as well as an English-Russian terminological glossary."
+}
