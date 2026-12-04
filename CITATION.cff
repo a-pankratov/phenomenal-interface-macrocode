@@ -8,36 +8,7 @@ authors:
 - family-names: "Bot"
   given-names: "Hew"
   orcid: "https://orcid.org/0000-0000-0000-0000"
-type: article
 title: "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer’s Limit"
 doi: 10.5281/zenodo.24807937
 date-released: 2026-12-03
 url: "https://github.com/a-pankratov/phenomenal-interface-macrocode"
-abstract: >-
-  This paper offers a thermodynamic and structural-realist resolution to David Chalmers’
-  "hard problem of consciousness" and the puzzle of downward mental causation without
-  violating the causal closure of the physical world. Building upon the theory of carrier-free
-  onto-information (OI) and its two-tier regulatory architecture—the Logic Framework (LF)
-  and the Action Framework (AF)—established in Pankratov (2026), subjective phenomenal
-  experience (qualia) is conceptualised neither as a neurophysiological epiphenomenon nor
-  as a Cartesian substance, but as a high-level noetic macrocode.
-keywords:
-  - philosophy of mind
-  - hard problem of consciousness
-  - qualia
-  - mental causation
-  - causal closure
-  - Landauer's principle
-  - ontic structural realism
-  - carrier-free onto-information
-  - sheaf theory
-year: 2026
-references:
-  - type: article
-    title: "Beyond Substance: A Theory of Carrier-Free Onto-Information and Synchronous Onto-Initiation"
-    authors:
-      - family-names: "Pankratov"
-        given-names: "Anatoly"
-        orcid: "https://orcid.org/0009-0001-2072-1599"
-    year: 2026
-    doi: "10.5281/zenodo.24793964"
