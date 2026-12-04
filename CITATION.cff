@@ -6,7 +6,8 @@ preferred-citation:
     - family-names: Pankratov
       given-names: Anatoly
   title: "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer’s Limit"
-  identifiers:
+  doi: 10.5281/zenodo.24807937  
+identifiers:
     - type: doi
-      value: 10.5281/zenodo.24807937
+      value: 
   date-released: 2026-12-03
